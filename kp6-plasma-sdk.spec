@@ -4,18 +4,18 @@
 # TODO:
 # PackageKit qt5
 #
-%define		kdeplasmaver	6.8.3
+%define		kdeplasmaver	6.8.4
 %define		qtver		5.15.2
 %define		kpname		plasma-sdk
 
 Summary:	KDE Plasma Desktop
 Name:		kp6-%{kpname}
-Version:	6.8.3
+Version:	6.8.4
 Release:	1
 License:	LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/plasma/%{kdeplasmaver}/%{kpname}-%{version}.tar.xz
-# Source0-md5:	2463fe03afe45ba11ed39fc7f62dfa61
+# Source0-md5:	1a9659a6df3ce2d454ba9b6d5fdd3686
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	cmake >= 3.16.0
@@ -107,6 +107,9 @@ rm -rf $RPM_BUILD_ROOT
 %{_desktopdir}/org.kde.plasma.lookandfeelexplorer.desktop
 %{_desktopdir}/org.kde.plasma.themeexplorer.desktop
 
+%lang(ar) %{_mandir}/ar/man1/kqml.1*
+%lang(ar) %{_mandir}/ar/man1/plasmaengineexplorer.1*
+%lang(ar) %{_mandir}/ar/man1/plasmoidviewer.1*
 %lang(ca) %{_mandir}/ca/man1/kqml.1*
 %lang(ca) %{_mandir}/ca/man1/plasmaengineexplorer.1*
 %lang(ca) %{_mandir}/ca/man1/plasmoidviewer.1*
